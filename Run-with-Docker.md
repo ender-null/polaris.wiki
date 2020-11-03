@@ -5,7 +5,7 @@ touch combined.log
 touch error.log
 ```
 
-2. You need your **Firebase config** saved in .json format and named _firebase.json_, this file has the following format:
+2. [[Configure Firebase project|Configure-Firebase]] if you didn't have, and then save your **Firebase config** in .json format and named _firebase.json_, this file has the following format:
 ```
 {
   "apiKey": "YOUR_OWN_VALUE_HERE",
@@ -25,7 +25,12 @@ mkdir .tdlib_files
 
 # Run, stop and remove container
 
-## Download and run image with docker.
+## Download image
+```
+docker pull ghcr.io/luksireiku/polaris-js:latest
+```
+
+## First run with docker.
 ```
 docker run  \
   -v $PWD/error.log:/usr/src/app/error.log \
